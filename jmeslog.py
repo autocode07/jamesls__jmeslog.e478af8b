@@ -117,7 +117,8 @@ class JMESLogEntry:
         entry_dict = self.to_dict()
         return json.dumps(entry_dict, indent=2)
 
-    def to_dict(self) -> Dict[str, str]:
+    def to_dict(self) ->Dict[str, str]:
+        """TODO: Implement this function"""
         return asdict(self)
 
     def is_completed(self) -> bool:
