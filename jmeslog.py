@@ -293,7 +293,8 @@ class EntryFileWriter:
 
 class EntryRecorder:
     def __init__(self, entry_gen: EntryGenerator, schema: EntrySchema,
-                 file_writer: EntryFileWriter, output_dir: str = '.changes'):
+        file_writer: EntryFileWriter, output_dir: str='.changes'):
+        """TODO: Implement this function"""
         self._entry_gen = entry_gen
         self._schema = schema
         self._file_writer = file_writer
