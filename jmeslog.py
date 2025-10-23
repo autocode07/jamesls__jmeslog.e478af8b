@@ -242,16 +242,20 @@ class EntryFileParser:
 
 
 class EntryGenerator:
+
     def __init__(self, entry: JMESLogEntry, retriever: EditorRetriever):
+        """TODO: Implement this function"""
         self._entry = entry
         self._retriever = retriever
 
     def complete_entry(self) -> None:
+        """TODO: Implement this function"""
         if not self._entry.is_completed():
             self._retriever.prompt_entry_values(self._entry)
 
     @property
     def change_entry(self) -> JMESLogEntry:
+        """TODO: Implement this function"""
         return self._entry
 
 
