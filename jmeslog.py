@@ -506,14 +506,9 @@ def cmd_pending(args: argparse.Namespace) -> int:
     return 0
 
 
-def _render_single_release_changes(change_collection: JMESLogEntryCollection,
-                                   out: IO[str]) -> None:
-    for change in change_collection.changes:
-        description = '\n  '.join(change.description.splitlines())
-        out.write(
-            f'* {change.type}:{change.category}:{description}\n'
-        )
-    out.write('\n\n')
+def _render_single_release_changes(change_collection: JMESLogEntryCollection, out: IO[str]) -> None:
+    """TODO: Implement this function"""
+    pass
 
 
 class ChangeQuery:
